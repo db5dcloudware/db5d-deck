@@ -48,7 +48,7 @@ jobs:
 
       - name: Fix npm audit
         id: npm-audit
-        uses: nextcloud-libraries/npm-audit-action@2a60bd2e79cc77f2cc4d9a3fe40f1a69896f3a87 # v0.1.0
+        uses: nextcloud-libraries/npm-audit-action@93a763ab26bff47ab61dc2e69eec79884957c3fa # v0.3.0
 
       - name: Run npm ci and npm run build
         if: always()
